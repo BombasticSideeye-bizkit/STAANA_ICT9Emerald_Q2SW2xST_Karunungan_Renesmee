@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <title>Ice Cream School Navigation Bar</title>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+ <link href="styles.css" rel="stylesheet">
+
+ <style>
+        .btn {
+            background-color: #fff1d2;
+            color:  #944c57;
+        }
+
+        .btn:hover {
+          background-color: #944c57;
+          color: #fff1d2;
+        }
+
+        .pink {
+         --bs-table-bg: #ffb6c1;
+         
+    }
+
+    .cream {
+       --bs-table-bg: #f9f3e6;
+    }
+
+    .table-bordered {
+        border-color: #b48d93;
+    }
+
+    .table-bordered2 {
+        border-color: #bab2a1;
+    }
+
+    .bg {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          position: relative;
+          left: 50%;
+          transform: translateX(-50%);
+          width: 100%;
+          height: 100%;
+          border-radius: 10px;
+          padding: 20px;
+          
+        }
+
+
+    </style>
+
+
+</head>
+<body style="font-family: Optima;">
+
+    <nav class="navbar navbar-expand-sm navbar-light" style="background-color: #fff1d2;">
+ <div class="container-fluid">
+   <a class="navbar-brand" href="index.html"><img src="Logo.png" alt="logo" height="50px" width=""></a>
+   <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+     <span class="navbar-toggler-icon"></span>
+   </button>
+
+
+   <div class="collapse navbar-collapse" id="mynavbar">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html" target="_self">Enroll Now</a>
+       </li>
+     </ul>
+     <form class="d-flex">
+       <input class="form-control me-2" type="text" placeholder="Search">
+       <button class="btn" type="button" style="background-color: #ffb6c1;">Search</button>
+</form>
+   </div>
+ </div>
+</nav>
+<br>
+<div class="container mt-5 mb-5">
+    <div class="row g-4">
+        <div class="col-12">
+        <h2 class="text-center mb-4 light-bg text-dark"><div style="background-color: #ffb6c1; border-radius: 10px;">Office Hours</div></h2>
+        <div class="table-responsive">
+            <table class="table table-striped table-hover table-bordered">
+                <thead class="primary">
+                    <tr class="pink">
+                        <th>Day</th>
+                        <th>Office Hours</th>
+                        <th>Department</th>
+                    </tr>
+                </thead>
+                <tbody class="table-bordered2">
+                    <tr class="cream">
+                <td class="darker-cream">Monday</td>
+                <td class="darker-cream">8:00 AM - 4:00 PM</td>
+                <td class="darker-cream">Registrar's Office</td>
+              </tr>
+              <tr class="cream">
+                <td>Tuesday</td>
+                <td>8:00 AM - 4:00 PM</td>
+                <td>Accounting Office</td>
+              </tr>
+              <tr class="cream">
+                <td>Wednesday</td>
+                <td>8:00 AM - 4:00 PM</td>
+                <td>Guidance Office</td>
+              </tr>
+              <tr class="cream">
+                <td>Thursday</td>
+                <td>8:00 AM - 4:00 PM</td>
+                <td>Principal's Office</td>
+              </tr>
+              <tr class="cream">
+                <td>Friday</td>
+                <td>8:00 AM - 3:00 PM</td>
+                <td>Admin Office</td>
+              </tr>
+            </tbody>       
+            </table>
+        </div>
+        </div>
+        <div class="col-12">
+        <h1 class="display-4 text-center mb-4"><img src="Logo.png" alt="logo" height="100px" width="100px"> TSICM Student Enrollment Form</h1>
+        <p style="text-align: center">Kindly fill in this form to enroll for The School of the Ice Cream Makers.</p>
+        <br>
+            <form onsubmit="event.preventDefault(); window.location.href='thankyou.html'">
+  <div class="container-fluid">
+  <div class="form-house" class="container-fluid mt-3 text-dark" style="background-color: #ffb6c1; padding: 20px; border-radius: 10px;">
+      <div class="row mb-3">
+        <h4 class="mb-3">Student Information</h4>
+            <div class="col-md-6">
+              <label for="firstName" class="form-label">First Name</label>
+              <input type="text" class="form-control" id="firstName" placeholder="John" required />
+            </div>
+            <div class="col-md-6">
+              <label for="lastName" class="form-label">Last Name</label>
+              <input type="text" class="form-control" id="lastName" placeholder="Doe" required />
+            </div>
+          </div>
+    <div class="row mb-3">
+            <div class="col-md-4">
+              <label for="birthDate" class="form-label">Birth Date</label>
+              <input type="date" class="form-control" id="birthDate" required />
+            </div>
+            <div class="col-md-4">
+              <label for="gender" class="form-label">Gender</label>
+              <select class="form-select" id="gender" required>
+                <option value="">Select...</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Prefer not to say</option>
+              </select>
+            </div>
+            <div class="col-md-4">
+              <label for="studentLevel" class="form-label">Student Level</label>
+              <select class="form-select" id="studentLevel" required>
+                <option value="">Select...</option>
+                <option>Beginner</option>
+                <option>Intermediate</option>
+                <option>Advanced</option>
+              </select>
+            </div>
+            </div>
+
+            <h4 class="mb-3">Other Information</h4>
+          <div class="mb-3">
+            <label class="form-label">Mode of Learning</label>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="modeLearning" id="online" value="Online" />
+              <label class="form-check-label" for="online">Online</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="modeLearning" id="faceToFace" value="Face-to-Face" />
+              <label class="form-check-label" for="faceToFace">Face-to-Face</label>
+            </div>
+          </div>
+
+          <div class="mb-4">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="agreeTerms" required />
+              <label class="form-check-label" for="agreeTerms">
+                I confirm that the information provided is true and complete.
+              </label>
+            </div>
+          </div>
+          <div class="text-center">
+            <button type="submit" class="btn btn-lg">Submit Enrollment</button>
+          </div>
+        </form>
+      </div>
+            </form>
+        </div>    
+        </div>
+    </div>
+</div>
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
